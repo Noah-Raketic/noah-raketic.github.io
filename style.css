@@ -14,7 +14,12 @@ body {
 }
 
 #signal-card { 
-    background-color: #3b45fd;
+    background-color: #3b45ed;
+    color: white;
+}
+
+#simplex-card { 
+    background-color: #191559;
     color: white;
 }
 
